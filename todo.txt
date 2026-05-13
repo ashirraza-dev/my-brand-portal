@@ -1,0 +1,11 @@
+My App Development Journey:
+
+
+- GitHub seekhna ✅ Done
+- Cursor AI install karna (next)
+- Supabase setup karna
+- Apni pehli app ka plan banana
+- App ka login page banana
+- Dashboard banana
+- Database connect karna
+- Vercel pe deploy karna
